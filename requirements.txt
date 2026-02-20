@@ -1,0 +1,30 @@
+# Core Backend
+flask==2.3.2
+flask-socketio==5.3.6
+eventlet==0.33.3
+python-dotenv==1.0.0
+
+# Network Monitoring
+scapy==2.5.0
+pyshark==0.4.3
+dpkt==1.9.8
+
+# AI/ML Components
+scikit-learn==1.3.0
+tensorflow==2.12.0  # Optional for deep learning
+joblib==1.3.2
+pandas==2.0.3
+numpy==1.24.3
+
+# Database
+sqlalchemy==2.0.19
+flask-sqlalchemy==3.0.3
+
+# Security
+pyopenssl==23.2.0
+cryptography==41.0.2
+
+# Utilities
+python-dateutil==2.8.2
+tzlocal==5.0.1
+pyyaml==6.0.1

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE / Editor
+.vscode/
+.idea/
+.qodo/
+
+# Logs & Data
+*.log
+
+# Model files (comment out if you want to include them)
+# models/*.pkl
+# models/*.h5
+# models/*.joblib
